@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Friencis ♡</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --blush: #f8dce1;
+    --pink: #e99cae;
+    --rose: #c96c87;
+    --dark: #a64d68;
+    --cream: #fff9f5;
+    --card-bg: #ffffff;
+    --text: #5d3e46;
+    --muted: #96727b;
+    --border: #f3dde2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    background: var(--cream);
+    color: var(--text);
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/* HERO */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 36px 24px;
+    background:
+        radial-gradient(circle at 18% 22%, #ffe3ea, transparent 38%),
+        radial-gradient(circle at 82% 78%, #f8d7de, transparent 40%),
+        radial-gradient(circle at 50% 50%, rgba(255, 255, 255, 0.7), transparent 65%),
+        var(--cream);
+    position: relative;
+}
+
+.hero-content {
+    animation: fadeUp 1.3s ease;
+    z-index: 2;
+}
+
+.small, .eyebrow {
+    font-size: 10px;
+    letter-spacing: 4px;
+    text-transform: uppercase;
+    color: var(--dark);
+    margin-bottom: 22px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 8.8vw, 90px);
+    font-weight: 400;
+    line-height: 1.12;
+    color: var(--text);
+}
+
+.hero h1 span {
+    font-family: 'Great Vibes', cursive;
+    color: var(--rose);
+    font-size: 1.24em;
+    font-weight: 400;
+}
+
+.subtitle {
+    margin: 24px auto 30px;
+    max-width: 400px;
+    font-size: 13px;
+    line-height: 1.95;
+    color: var(--muted);
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.main-btn {
+    background: var(--rose);
+    color: #ffffff;
+    border: none;
+    border-radius: 50px;
+    padding: 15px 32px;
+    font-size: 12px;
+    letter-spacing: 1px;
+    transition: .3s ease;
+    box-shadow: 0 12px 26px rgba(166, 77, 104, 0.22);
+}
+
+.main-btn:hover {
+    background: var(--dark);
+    transform: translateY(-3px);
+}
+
+.scroll {
+    margin-top: 86px;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #b48c96;
+}
+
+.hero-decoration {
+    position: absolute;
+    font-family: 'Great Vibes', cursive;
+    font-size: 280px;
+    color: #f4d3da;
+    opacity: 0.45;
+    right: -35px;
+    bottom: -90px;
+    user-select: none;
+}
+
+/* SECTIONS */
+
+.section {
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 400;
+    font-size: clamp(30px, 4.8vw, 46px);
+    line-height: 1.35;
+    color: var(--text);
+    margin-bottom: 22px;
+}
+
+.intro {
+    max-width: 700px;
+    margin: auto;
+}
+
+.intro p:not(.eyebrow) {
+    max-width: 470px;
+    margin: auto;
+    line-height: 2;
+    font-size: 13px;
+    color: var(--muted);
+}
+
+.divider {
+    color: var(--rose);
+    font-size: 14px;
+    letter-spacing: 3px;
+    margin-top: 34px;
+}
+
+/* GALLERY */
+
+.gallery {
+    background: #fff1f2;
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+}
+
+.photo-grid {
+    max-width: 850px;
+    margin: 60px auto 0;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 42px;
+}
+
+.photo-card {
+    background: var(--card-bg);
+    padding: 12px 12px 22px;
+    border-radius: 6px;
+    border: 1px solid #f6e4e8;
+    box-shadow: 0 16px 38px rgba(142, 88, 99, 0.12);
+    transition: .4s ease;
+}
+
+.photo-card:hover {
+    transform: rotate(0deg) translateY(-8px) scale(1.02);
+}
+
+.photo-card img {
+    width: 100%;
+    height: 295px;
+    object-fit: cover;
+    border-radius: 4px;
+    display: block;
+}
+
+.photo-card p {
+    margin-top: 16px;
+    font-family: 'Great Vibes', cursive;
+    font-size: 28px;
+    color: var(--dark);
+}
+
+.rotate-left { transform: rotate(-3deg); }
+.rotate-right { transform: rotate(3deg); }
+
+/* LETTER */
+
+.letter-section {
+    min-height: 750px;
+    background: var(--cream);
+}
+
+.envelope-wrapper {
+    width: 300px;
+    height: 210px;
+    margin: 68px auto 48px;
+    perspective: 1000px;
+}
+
+.envelope {
+    width: 100%;
+    height: 100%;
+    position: relative;
+    transform-style: preserve-3d;
+}
+
+.envelope-back {
+    position: absolute;
+    inset: 0;
+    background: #d8839a;
+    border-radius: 8px;
+}
+
+.envelope-front {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 100%;
+    background: #eaa5b6;
+    border-radius: 0 0 8px 8px;
+    clip-path: polygon(0 100%, 0 0, 50% 65%, 100% 0, 100% 100%);
+    z-index: 3;
+}
+
+.envelope-flap {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 112px;
+    background: #c86f89;
+    border-radius: 8px 8px 0 0;
+    clip-path: polygon(0 0, 100% 0, 50% 100%);
+    transform-origin: top;
+    transition: transform .8s;
+    z-index: 4;
+}
+
+.envelope-heart {
+    position: absolute;
+    top: 82px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: #ffffff;
+    font-size: 34px;
+    z-index: 5;
+}
+
+.envelope.open .envelope-flap {
+    transform: rotateX(180deg);
+    z-index: 1;
+}
+
+.envelope.open .envelope-heart {
+    opacity: 0;
+}
+
+/* SHARP ZOOMED-IN LETTER MODAL */
+
+.letter-backdrop {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(66, 28, 40, 0.62);
+    z-index: 900;
+}
+
+.letter-backdrop.show {
+    display: block;
+}
+
+.letter-paper {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    width: min(92vw, 480px);
+    max-height: 82vh;
+    background: #fffdfd;
+    padding: 36px 32px;
+    text-align: left;
+    overflow-y: auto;
+    opacity: 0;
+    pointer-events: none;
+    border-radius: 18px;
+    border: 1px solid #f4dce2;
+    transform: translate(-50%, -50%) scale(0.5);
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.3s ease;
+    z-index: 1000;
+    box-shadow: 0 25px 70px rgba(74, 24, 40, 0.35);
+}
+
+.letter-paper.open {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translate(-50%, -50%) scale(1);
+}
+
+.letter-paper h3 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 38px;
+    font-weight: 400;
+    color: var(--dark);
+    margin: 10px 0 14px;
+}
+
+.letter-paper p {
+    font-size: 13.5px;
+    line-height: 1.9;
+    margin-bottom: 14px;
+    color: var(--text);
+}
+
+.signature { text-align: center; }
+
+.letter-signoff {
+    text-align: right;
+    font-size: 13px;
+    color: var(--muted) !important;
+    margin-top: 8px;
+    margin-bottom: 0 !important;
+}
+
+.close-letter-btn {
+    display: block;
+    margin: 24px auto 0;
+    background: var(--rose);
+    color: #ffffff;
+    border: none;
+    border-radius: 50px;
+    padding: 12px 28px;
+    font-size: 12px;
+    letter-spacing: 0.8px;
+    transition: .25s;
+}
+
+.close-letter-btn:hover {
+    background: var(--dark);
+}
+
+/* SURPRISE */
+
+.final-section {
+    background: linear-gradient(145deg, #fbe2e7, #fff3ee);
+}
+
+.final-card {
+    max-width: 650px;
+    margin: auto;
+    background: rgba(255, 255, 255, 0.78);
+    padding: 68px 30px 44px;
+    border: 1px solid #ffffff;
+    border-radius: 24px;
+    box-shadow: 0 20px 55px rgba(184, 94, 120, 0.14);
+}
+
+.final-card > p:not(.eyebrow) {
+    font-size: 13.5px;
+    line-height: 2;
+    max-width: 420px;
+    margin: 0 auto 30px;
+    color: var(--muted);
+}
+
+#surpriseMessage {
+    display: none;
+    margin-top: 38px;
+    animation: fadeUp 1s ease;
+}
+
+#surpriseMessage h2 {
+    color: var(--dark);
+    font-family: 'Great Vibes', cursive;
+    font-size: 50px;
+}
+
+#surpriseMessage p {
+    font-size: 13.5px;
+    color: var(--muted);
+}
+
+.big-heart {
+    font-size: 72px;
+    color: var(--rose);
+    animation: heartbeat 1s infinite;
+    margin-top: 18px;
+}
+
+.card-signoff {
+    text-align: right;
+    font-size: 13px;
+    color: var(--muted);
+    margin-top: 28px;
+    margin-bottom: 0;
+}
+
+/* FLOATING HEARTS */
+
+.heart {
+    position: fixed;
+    bottom: -30px;
+    color: #df8fa3;
+    pointer-events: none;
+    z-index: 1100;
+    animation: floatHeart linear forwards;
+}
+
+@keyframes floatHeart {
+    to {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(32px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes heartbeat {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+}
+
+@media(max-width:600px) {
+    .photo-grid { gap: 20px; }
+
+    .photo-card { padding: 8px 8px 18px; }
+
+    .photo-card img { height: 188px; }
+
+    .photo-card p { font-size: 22px; }
+
+    .envelope-wrapper { width: 270px; }
+
+    .letter-paper {
+        padding: 28px 22px;
+    }
+
+    .letter-paper p {
+        font-size: 13px;
+    }
+
+    .section { padding: 80px 18px; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-content">
+        <p class="small">A LITTLE SOMETHING FOR YOU ♡</p>
+
+        <h1>For You,<br><span>Friencis</span></h1>
+
+        <p class="subtitle">
+            Every little moment with you is my favorite memory.
+        </p>
+
+        <button class="main-btn" onclick="scrollToLetter()">
+            Open Your Gift ♡
+        </button>
+
+        <div class="scroll">SCROLL TO EXPLORE ↓</div>
+    </div>
+
+    <div class="hero-decoration">♡</div>
+</section>
+
+<!-- INTRO -->
+<section class="intro section">
+    <p class="eyebrow">TO THE GIRL WHO MAKES ME SMILE</p>
+
+    <h2>You make my world<br>a little more beautiful.</h2>
+
+    <p>
+
+    </p>
+
+    <div class="divider">♡ ───── ♡</div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery section">
+    <p class="eyebrow">OUR LITTLE MEMORIES</p>
+
+    <h2>Moments I want to keep forever.</h2>
+
+    <div class="photo-grid">
+
+        <div class="photo-card rotate-left">
+            <img src="images/friencisscute.jpg" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='friencisscute.jpg';}" alt="Friencis cute memory">
+            <p>My favorite smile ♡</p>
+        </div>
+
+        <div class="photo-card rotate-right">
+            <img src="images/frjm.jpg" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='frjm.jpg';}" alt="Friencis and James memory">
+            <p>Happy little moments</p>
+        </div>
+
+        <div class="photo-card rotate-right">
+            <img src="images/ganda mo.jpg" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='ganda mo.jpg';}" alt="Ganda mo memory">
+            <p>Always pretty ♡</p>
+        </div>
+
+        <div class="photo-card rotate-left">
+            <img src="images/withu.jpg" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='withu.jpg';}" alt="With you memory">
+            <p>With you, always.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- LOVE LETTER -->
+<section class="letter-section section" id="letter">
+
+    <p class="eyebrow">SOMETHING FROM MY HEART</p>
+    <h2>A Letter For Friencis</h2>
+
+    <div class="envelope-wrapper">
+
+        <div class="envelope" id="envelope">
+
+            <div class="envelope-back"></div>
+            <div class="envelope-front"></div>
+            <div class="envelope-flap"></div>
+            <div class="envelope-heart">♡</div>
+
+        </div>
+    </div>
+
+    <div class="letter-backdrop" id="letterBackdrop"></div>
+
+    <div class="letter-paper" id="letterPaper">
+
+        <p>Dear Friencis,</p>
+
+        <h3>My Love ♡</h3>
+
+        <p>
+            I just want you to know how thankful
+            I am to have you in my life.
+        </p>
+
+        <p>
+            Thank you for making ordinary days
+            feel special. Thank you for your
+            smiles, your laughter, and for simply
+            being you.
+        </p>
+
+        <p>
+            I may not be perfect, and I may not
+            always find the right words, but
+            one thing is certain: you mean
+            so much to me.
+        </p>
+
+        <p>
+            I hope we continue making beautiful
+            memories together.
+        </p>
+
+        <h3 class="signature">I love you always ♡</h3>
+
+        <p class="letter-signoff">- james</p>
+
+        <button type="button" class="close-letter-btn" id="closeLetter">
+            Close Letter
+        </button>
+    </div>
+
+    <button class="main-btn" id="openLetter">
+        Open My Letter 💌
+    </button>
+
+</section>
+
+<!-- FINAL SURPRISE -->
+<section class="final-section section">
+
+    <div class="final-card">
+
+        <p class="eyebrow">ONE LAST THING...</p>
+
+        <h2>Do you know how special you are?</h2>
+
+        <p>
+            If I could choose someone to make memories
+            with over and over again,
+            I would still choose you, Friencis.
+        </p>
+
+        <button class="main-btn" onclick="showSurprise()">
+            Click for a Surprise ♡
+        </button>
+
+        <div id="surpriseMessage">
+            <h2>You're my favorite person, Friencis. ❤️</h2>
+            <p>Thank you for being part of my life.</p>
+            <div class="big-heart">♥</div>
+        </div>
+
+        <p class="card-signoff">- james</p>
+
+    </div>
+
+</section>
+
+<div id="hearts"></div>
+
+<script>
+// SCROLL
+function scrollToLetter() {
+    document.getElementById("letter").scrollIntoView({
+        behavior: "smooth"
+    });
+}
+
+// OPEN & CLOSE LETTER
+const envelope = document.getElementById("envelope");
+const letterPaper = document.getElementById("letterPaper");
+const openBtn = document.getElementById("openLetter");
+const closeBtn = document.getElementById("closeLetter");
+const backdrop = document.getElementById("letterBackdrop");
+
+function openLetterModal() {
+    envelope.classList.add("open");
+    letterPaper.classList.add("open");
+    backdrop.classList.add("show");
+    createHearts(15);
+}
+
+function closeLetterModal() {
+    envelope.classList.remove("open");
+    letterPaper.classList.remove("open");
+    backdrop.classList.remove("show");
+}
+
+openBtn.addEventListener("click", openLetterModal);
+closeBtn.addEventListener("click", closeLetterModal);
+backdrop.addEventListener("click", closeLetterModal);
+
+// SURPRISE
+function showSurprise() {
+    const message = document.getElementById("surpriseMessage");
+
+    message.style.display = "block";
+
+    createHearts(35);
+
+    message.scrollIntoView({
+        behavior: "smooth",
+        block: "center"
+    });
+}
+
+// FLOATING HEARTS
+function createHeart() {
+    const heart = document.createElement("div");
+
+    heart.className = "heart";
+
+    const hearts = ["♡", "♥", "💕", "❤"];
+
+    heart.innerHTML = hearts[
+        Math.floor(Math.random() * hearts.length)
+    ];
+
+    heart.style.left = Math.random() * 100 + "vw";
+
+    heart.style.fontSize =
+        (Math.random() * 20 + 12) + "px";
+
+    heart.style.animationDuration =
+        (Math.random() * 5 + 5) + "s";
+
+    document.getElementById("hearts").appendChild(heart);
+
+    setTimeout(() => heart.remove(), 10000);
+}
+
+// HEART GENERATOR
+setInterval(createHeart, 700);
+
+function createHearts(amount) {
+    for (let i = 0; i < amount; i++) {
+        setTimeout(createHeart, i * 100);
+    }
+}
+</script>
+
+</body>
+</html>
